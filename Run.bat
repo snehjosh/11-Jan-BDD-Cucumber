@@ -1,0 +1,2 @@
+F:\ONLY AUTOMATION_Eclipse_Downloaded\BDD_Cucumber_Framework
+mvn test
